@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization of Erdős Problem #538, please cite it using the metadata below."
+type: software
+title: "erdos538-lean: Kernel-Checked Lean 4 Formalization of Reciprocal Mass with Bounded Prime Multiplicities (Erdős Problem #538)"
+version: 1.0.0
+date-released: 2026-12-11
+authors:
+  - family-names: Hamilton
+    given-names: Christopher
+    email: christopherhamiltonresearch@gmail.com
+    orcid: "https://orcid.org/0009-0007-5367-8615"
+    affiliation: Independent Researcher
+repository-code: https://github.com/hamiltoneyeinc/erdos538-lean
+url: https://hamiltoneyeinc.github.io/
+license:
+  - MIT
+  - Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - Erdos problems
+  - number theory
+  - reciprocal mass
+  - Turan density
+  - FormalConjectures
+  - JSP-000431

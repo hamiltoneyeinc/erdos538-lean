@@ -1,0 +1,51 @@
+=== Erdos538 Verification Log ===
+Date (UTC): 2026-12-11T01:41:57Z
+Toolchain: leanprover/lean4:v4.33.1
+Mathlib rev (lake-manifest.json): 0df444a360eaa60ab8c11dca51a86af692955474
+Upstream FormalConjectures 538.lean commit: d9f6ffa8dd7fc2b8b597dd1f7a824d27b12b88af
+
+=== Line Counts ===
+   591 Erdos538/CentralWindow.lean
+    86 Erdos538/Defs.lean
+   177 Erdos538/FirstLoss.lean
+  1584 Erdos538/HarmonicTransfer.lean
+    30 Erdos538/Main.lean
+   519 Erdos538/Mertens.lean
+   718 Erdos538/SimplexTuran.lean
+   145 Erdos538/Theorem1.lean
+     8 Erdos538.lean
+    74 AxiomAudit.lean
+  3932 total
+
+=== Upstream Definition Diff Receipt (fc_538.lean:32-46 vs Erdos538/Defs.lean:37-51) ===
+0 diff lines (byte-for-byte identical)
+
+=== Extended Hygiene Scan ===
+Command: rg -n 'sorry|admit|axiom|native_decide|bv_decide|unsafe|implemented_by|extern|opaque|debug\.skipKernelTC|ofReduceBool' Erdos538/ Erdos538.lean
+0 matches (clean)
+
+=== lake build Erdos538 ===
+✔ [8706/8715] Built Erdos538.Defs (2.5s)
+✔ [8707/8715] Built Erdos538.SimplexTuran (4.6s)
+✔ [8708/8715] Built Erdos538.Mertens (4.7s)
+✔ [8709/8715] Built Erdos538.FirstLoss (3.2s)
+✔ [8710/8715] Built Erdos538.HarmonicTransfer (7.6s)
+✔ [8711/8715] Built Erdos538.CentralWindow (4.6s)
+✔ [8712/8715] Built Erdos538.Theorem1 (3.7s)
+✔ [8713/8715] Built Erdos538.Main (2.6s)
+✔ [8714/8715] Built Erdos538 (2.4s)
+Build completed successfully (8715 jobs).
+
+=== lake env lean -DwarningAsError=true AxiomAudit.lean (fail-closed #guard_msgs, 34 declarations) ===
+PASS AxiomAudit.lean (exit 0; external statement lock + all 34 #guard_msgs axiom locks matched [propext, Classical.choice, Quot.sound])
+
+=== lake env leanchecker (all 8 modules + root) ===
+PASS Erdos538.Defs
+PASS Erdos538.Mertens
+PASS Erdos538.SimplexTuran
+PASS Erdos538.HarmonicTransfer
+PASS Erdos538.CentralWindow
+PASS Erdos538.FirstLoss
+PASS Erdos538.Theorem1
+PASS Erdos538.Main
+PASS Erdos538
